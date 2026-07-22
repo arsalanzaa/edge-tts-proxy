@@ -5,7 +5,7 @@ import io
 
 app = FastAPI()
 
-VOICE = "hi-IN-SwaraNeural" 
+VOICE = "hi-IN-MadhurNeural" 
 
 @app.post("/tts")
 async def text_to_speech(data: dict):
